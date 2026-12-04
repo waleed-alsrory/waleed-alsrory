@@ -8,7 +8,7 @@ I enjoy developing desktop applications, modern web platforms, and cross-platfor
 
 ---
 
-🚀 Technologies & Tools
+🚀 Technologies & Skills
 
 🖥️ Desktop Development
 
@@ -34,7 +34,8 @@ I enjoy developing desktop applications, modern web platforms, and cross-platfor
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
-</p>🛠️ Development Tools
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>🛠️ Development Tools & Platforms
 
 <p>
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
@@ -42,6 +43,10 @@ I enjoy developing desktop applications, modern web platforms, and cross-platfor
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p><p>
+  <a href="https://antigravity.google/">
+    <img src="https://img.shields.io/badge/Google_Antigravity-AI_Development-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  </a>
 </p>---
 
 🎯 Areas of Interest
@@ -55,12 +60,11 @@ I enjoy developing desktop applications, modern web platforms, and cross-platfor
 
 ---
 
-📊 GitHub Statistics
+📂 Featured Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=waleed-alsrory&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleed-alsrory&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>---
+Coming soon! I'm working on adding my projects here.
+
+---
 
 🌐 Connect With Me
 
@@ -75,7 +79,6 @@ I enjoy developing desktop applications, modern web platforms, and cross-platfor
 </p><p align="center">
   ⭐ Thanks for visiting my profile!
 </p>
-
 <!--
 **waleed-alsrory/waleed-alsrory** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
