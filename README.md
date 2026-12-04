@@ -68,11 +68,11 @@ Coming soon! I'm working on adding my projects here.
 
 🌐 Connect With Me
 
-<p>
+<p2>
   <a href="https://github.com/waleed-alsrory">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>---
+</p2>---
 
 <p align="center">
   <i>Always learning, always building, always improving.</i>
